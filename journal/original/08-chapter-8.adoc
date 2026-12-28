@@ -4,7 +4,7 @@ The yearly meeting of London coming on,
 and his mind being brought under deep exercise and discouragement,
 no memorandums occur until the following, viz:
 
-I laid aside my pen until this morning, the 6th of sixth month, and second of the week;
+"`I laid aside my pen until this morning, the 6th of sixth month, and second of the week;
 feeling more cheerful and comfortable in mind.
 I have passed through a scene of affliction of late,
 not only during the time of the yearly meeting, but since;
@@ -244,7 +244,7 @@ who needs thy sympathy and prayers for his support, and probably may yet more ne
 --
 
 "`Seventh month 10th,
-first-day.--Having heard that Wahham Abbey meeting was to be opened this day,
+first-day.--Having heard that Waltham Abbey meeting was to be opened this day,
 for the few living in that neighbourhood and Epping,
 I felt a freedom to go and sit with them, and was accompanied by Thomas Horne,
 wife and daughter S. Soon after I sat down amongst the little company,
@@ -279,9 +279,9 @@ Surely it is of the Lord`'s goodness I am not confounded.
 Attended the school meeting at Clerkenwell, and an examination of the scholars.
 William and David had good opportunities with the children.
 
-"`15th.--Went on board the ship William Penn with Nicholas Wain, my father David Bacon,
+"`15th.--Went on board the ship William Penn with Nicholas Waln, my father David Bacon,
 Sarah Harrison, George Dillwyn and wife, David Sands, William Savery, and others.
-Nicholas Wain appeared easy to take his passage.
+Nicholas Waln appeared easy to take his passage.
 After dinner retired for the purpose of writing.`"
 
 [.offset]
@@ -400,7 +400,7 @@ that there is much of a dwelling on the surface, not only in people, but in the 
 Are the different states visited by all thus concerned,
 as their various exigencies require?
 The ground of true ministry appears increasingly awful to my view,
-and '`Who is sufficient for the work,`" is the frequent inquiry raised;
+and '`Who is sufficient for the work,`' is the frequent inquiry raised;
 and who can be fitted,
 but such as are willing to drink of the cup and bear the repeated
 baptisms. These bear about in the body the marks of the Lord Jesus,
@@ -621,7 +621,7 @@ Thomas Scattergood.
 
 --
 
-"`Eighth month 2nd.--After attending the meeting at Maiden,
+"`Eighth month 2nd.--After attending the meeting at Malden,
 which I trust was a profitable one, rode to the widow Hurnard`'s.
 
 "`3rd.--A solid opportunity with this family, including the servant maid,
@@ -643,7 +643,7 @@ The people in the streets, as we passed along,
 were very respectful and kind in noticing me, and I felt much love to them.
 A number of poor children were at the meeting,
 and I hope from among this class the Lord will raise up, in time, children unto Abraham,
-even`' as from among the stones.
+even as from among the stones.
 A number of persons of higher degree attended also,
 and I trust it was a meeting which will be remembered--
 the Lord be praised for the help extended.
@@ -775,7 +775,7 @@ We got into Amersham near dark, after riding about thirty miles.
 "`25th.--Attended the week-day meeting; divers of the town came in, and I had an open,
 good meeting.
 This is the town where the corpse, mentioned in Thomas Ellwood`'s journal,
-+++[+++See [.book-title]#Friends Library#, vol, 7, p. 394,]
++++[+++See [.book-title]#Friends Library#, vol. 7, p. 394,]
 was thrown from Friends`' shoulders and laid in the street some time; and Isaac Penington,
 Thomas Ellwood and others were put into prison for attending the funeral.
 I was shown the place, near the market house.
@@ -806,7 +806,7 @@ To the week-day meeting at this place, which was a pretty open time:
 in the afternoon went on to Bristol, where we arrived towards evening.
 
 "`Ninth month 1st.--To Thomas Phillips`', near the Wells,
-where came the widow Usher and daughter,
+where came the widow Ussher and daughter,
 who are attending upon a daughter in a consumption, and near her end;
 and a sweet season we had together.
 When I met with them in Waterford, Ireland, they were gay women,
@@ -857,7 +857,7 @@ having first been favoured with a ray of light and encouragement myself.
 O what a mercy and favour; and yet, afterwards the tempter was near,
 who would whisper this language; '`Well done; thou hast had a large time.`'
 O may my soul be prostrated!
-The widow Usher and daughter Lucy, and other Friends dined with us,
+The widow Ussher and daughter Lucy, and other Friends dined with us,
 and when we sat down to table I ventured to appear in prayer,
 which proved a tendering season; the Lord be praised, and the creature abased.
 
@@ -887,9 +887,9 @@ which may in wisdom be opened.
 among whom were divers tender minds; and it was a time to be remembered.
 A young man who is under convincement came in, with whom I had a tendering time alone.
 Parted sweetly from my friends at Bristol, and journeyed on to Bath, where we dined,
-and reached Melkshara, twenty-four miles.`"
+and reached Melksham, twenty-four miles.`"
 
-"`16th.--Got to Hungerford, and 17th to Reading;
+16th.--Got to Hungerford, and 17th to Reading;
 where he tarried a few days to rest and wait for the holding of the quarterly meeting.
 
 "`20th.--To the quarterly meeting;
@@ -1048,7 +1048,7 @@ which seemed to me applicable to this finishing stroke, '`Arise, let us go hence
 
 "`24th.--Attended Ratcliff meeting,
 and after sitting most of the time under close exercise of mind,
-I was favoured in looking over my stoppings of late, with a pretty composed mind,
+I was favoured in looking over my steppings of late, with a pretty composed mind,
 and ventured to bend the knee in prayer for preservation; and after it,
 there being a comfortable quiet over the meeting,
 I opened my prospect before the men and women, of going from house to house amongst them;
@@ -1489,7 +1489,7 @@ not only by his wife and daughters, but my valued companion,
 who though we had gone through our visit to that meeting, was not easy to leave me;
 and when I was able to go out,
 her mother and sister came for me and brought me to their
-quiet and hospitable habitation in White Heart Lane,
+quiet and hospitable habitation in White Hart Lane,
 Tottenham; where I have been mostly since.
 I account it a favour that I am here in a state of retirement:
 I have got so used to this kind family, and they to me, my strippings and baptisms,
@@ -1535,7 +1535,7 @@ In a letter of the same date, addressed to his much loved friend Rebecca Jones, 
 [.embedded-content-document.letter]
 --
 
-"`Thy acceptable letter came to hand the 13th of the first month,
+Thy acceptable letter came to hand the 13th of the first month,
 just as I was entering into a family visit within Westminster quarter,
 accompanied by Mary Stacey and Susanna Horne; since which,
 I have gone through those of the Peel, which finishes the families of London,
@@ -1642,7 +1642,7 @@ so far as to enable me yet to drink thereof to some profit.
 I humbly hope I can make this appeal unto him;
 '`Thou knowest I neither seek nor desire either outward or inward great riches,
 but of thy appointment, and to be led in a plain path, because of mine enemies;
-therefore, O Lord, sanctify the present dispensation, and forgive all my secret faults.
+therefore, O Lord, sanctify the present dispensation, and forgive all my secret faults.`'
 
 "`Sixth month 9th.--No settled and fixed prospect since
 finishing the family visit in Peel monthly meeting,
@@ -1825,7 +1825,7 @@ although each one may conclude his own burden enough.
 I remember while writing the language, '`He trod the wine press alone,
 and of the people there was none with him,`' and believe there may be, in measure,
 a similar experience in the line of painful exercise,
-although in the present superficial slate of things
+although in the present superficial state of things
 such may appear to have neither form nor comeliness,
 like their blessed Master.
 
@@ -1850,7 +1850,7 @@ I have so much faith respecting thy way clearing up, that I was ready to say,
 that perhaps even now, the renewings of the heavenly commission await thee;
 and though I feelingly observed the declension of thy bodily strength,
 surely the great healer of breaches can do all in this respect, as thou and I,
-my dear friend, have had cause often to acknowledge.`"
+my dear friend, have had cause often to acknowledge.
 
 --
 
@@ -1978,7 +1978,7 @@ in the name of the Lord Jesus, and by the spirit of our God,`'
 even by the washing of regeneration and the renewing of the Holy Spirit.
 It is indeed a miracle of mercy--let reverence possess my soul,
 and a willingness to bow to His sovereign will and pleasure, from hence forward,
-and guard against a murmuring uneasy spirit, I trust that through all,
+and guard against a murmuring uneasy spirit. I trust that through all,
 this has not been charged against me, even in the midst of extremity,
 for there has been something which has kept my head above the waters;
 and I have been afraid of appearing to others, in this uncommon detention,
@@ -2356,7 +2356,7 @@ This was a lonely but instructive ride to me,
 amongst the mountains--many sheep were feeding on the sides of the hills,
 and interspersed among them are lakes of considerable extent.
 
-"`3rd.--Drank tea at Clement Satterthwail`'s, where I had a satisfactory opportunity,
+"`3rd.--Drank tea at Clement Satterthwaite`'s, where I had a satisfactory opportunity,
 in which a dear Friend, Hannah Wilson, who is eighty years old,
 and lively and green in her old age, joined in a short testimony.
 How comfortable to find a seed preserved, who are accounted for a remnant.
@@ -2439,7 +2439,7 @@ The entrance is paved with flag stone;
 on the right hand is a large room with a curious old fashioned window,
 somewhat like the modern projecting bow window; it is two steps up,
 and in it stands an old chair,
-on which was marked "`T. T. 1642,`" There is curious wrought work, in parts of the room,
+on which was marked '`T. T. 1642.`' There is curious wrought work, in parts of the room,
 and I think it was flagged.
 The staircase is a very singular one, with curious carved work, and goes up to the roof.
 One of the chambers has very old fashioned cut work over the chimney place,
@@ -2448,8 +2448,8 @@ The once beautiful garden and orchard, and the walls round them are all in ruins
 The meetinghouse is neat and comfortable, much such an one as that at Jordan`'s:
 there is a good wall around a large graveyard, with trees about the house,
 the two nearest the door not much unlike our pines or firs.
-Over the door is inscribed "`Ex. dono G. F.,
-1688;`" and I was informed he purchased the ground of one of his daughters-in-law,
+Over the door is inscribed '`Ex. dono G. F.,
+1688;`' and I was informed he purchased the ground of one of his daughters-in-law,
 and ordered the house to be built, but never saw it.
 +++[+++See Friends`' Library, vol. I. p. 96, 97,]
 There are yet two very old fashioned oaken chairs in the small part of the meetinghouse,
@@ -2494,7 +2494,7 @@ One of the grown-up sons had lately returned from off a man-of-war,
 on board of which he had been decoyed: he was much broken into tenderness and tears,
 in the opportunity, and told me on parting,
 he was disposed to remain and help his mother,
-his father having recently died after a short illness,
+his father having recently died after a short illness.
 O the sweet peace I felt in and near these old ruins, as well as after I left them,
 from an honest discharge of duty.
 We left Ulverstone, stopping near lake Windermere to tea, and got to Kendal about dusk.
@@ -2685,7 +2685,7 @@ principally addressed to the youth;
 and at the conclusion mentioned his intention of staying over first-day,
 requesting that Friends would invite their neighbours to come and sit with us.
 As our meetinghouse was not large enough to
-accommodate a great many more than our usual attenders.
+accommodate a great many more than our usual attenders,
 Friends obtained a very large building, erected for an iron foundery,
 which was unoccupied, fitted it up with a gallery and comfortable seats,
 and met there on first-day.
@@ -2739,7 +2739,7 @@ imparting many gospel truths, and touching upon the subjects of baptism,
 spiritual worship and our belief that revelation has not ceased.
 In the afternoon he was led to explain some of our peculiar tenets; amongst others,
 disapprobation of oaths and war, the latter of which,
-he said was one of the noblest testimonies we have to bear.`"
+he said was one of the noblest testimonies we have to bear.
 
 --
 
@@ -2971,7 +2971,7 @@ O the mystery of that way in which a true gospel minister is led and fed.
 I hope that at least I desire to be still rightly led about and instructed.
 
 "`Twelfth month 3rd, first-day.--To meeting in very great strippedness and poverty;
-and got some relief by unfolding some of my prospects in a close line.
+and got some relief by unfolding some of my prospects in a close line.`"
 
 [.offset]
 From a letter received from his friend David Brooks, of North Carolina,
@@ -3291,7 +3291,7 @@ and set with us on first-day morning next.
 "`29th.--To Clerkenwell meeting for the school children.
 Here, as often before, I felt openness and some enlargement,
 and hope my confidence was renewed,
-and also a willingness to trust my divine Master in the future stoppings along in life,
+and also a willingness to trust my divine Master in the future steppings along in life,
 to dispense whatever may be consistent with his will and pleasure;
 if I may but be accounted worthy rightly to suffer,
 and with humility and fear to rejoice.
